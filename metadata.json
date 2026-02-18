@@ -1,0 +1,8 @@
+
+{
+  "name": "Wildlife Eco Network",
+  "description": "A centralized platform for Indian wildlife sanctuaries with sustainable travel planning, AI-generated itineraries, official booking links, and state-wise ecological impact dashboards.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
