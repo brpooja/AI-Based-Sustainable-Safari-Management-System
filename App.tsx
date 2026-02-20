@@ -89,7 +89,7 @@ const App: React.FC = () => {
                 <ul className="space-y-4 text-gray-400">
                   <li>support@wildlifeeco.org</li>
                   <li>+91 1800-SAFE-WILD</li>
-                  <li>New Delhi, India</li>
+                  <li>Pune, India</li>
                 </ul>
               </div>
             </div>
@@ -99,7 +99,7 @@ const App: React.FC = () => {
             Vaishnavi Dixit | Aishwarya Kute | Pooja Balaji | Mokshada Raumnauth
             </div>
             <div className="pt-8 border-t border-gray-800 flex flex-col md:flex-row justify-between items-center text-sm text-gray-500 gap-4">
-              <p>© 2026 Wildlife Eco Network. All rights reserved.</p>
+              <p>© TEAM PROJECT 2026 Wildlife Eco Network. All rights reserved.</p>
               <div className="flex space-x-6">
                 <a href="#" className="hover:text-white">Privacy Policy</a>
                 <a href="#" className="hover:text-white">Terms of Service</a>
