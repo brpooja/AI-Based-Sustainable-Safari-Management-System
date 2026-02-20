@@ -93,6 +93,11 @@ const App: React.FC = () => {
                 </ul>
               </div>
             </div>
+            <div>AI Wildlife Project</div>
+            <div>
+            Developed by:  
+            Vaishnavi Dixit | Aishwarya Kute | Pooja Balaji | Mokshada Raumnauth
+            </div>
             <div className="pt-8 border-t border-gray-800 flex flex-col md:flex-row justify-between items-center text-sm text-gray-500 gap-4">
               <p>© 2024 Wildlife Eco Network. All rights reserved.</p>
               <div className="flex space-x-6">
@@ -109,3 +114,4 @@ const App: React.FC = () => {
 };
 
 export default App;
+
